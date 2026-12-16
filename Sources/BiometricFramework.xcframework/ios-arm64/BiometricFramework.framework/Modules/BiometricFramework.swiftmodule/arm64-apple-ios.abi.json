@@ -14689,8 +14689,7 @@
             "declAttributes": [
               "HasInitialValue",
               "HasStorage",
-              "SetterAccess",
-              "AccessControl"
+              "SetterAccess"
             ],
             "isFromExtension": true,
             "hasStorage": true,
@@ -14741,7 +14740,6 @@
             "moduleName": "BiometricFramework",
             "static": true,
             "declAttributes": [
-              "AccessControl",
               "RawDocComment"
             ],
             "isFromExtension": true,
@@ -14764,7 +14762,6 @@
             "moduleName": "BiometricFramework",
             "static": true,
             "declAttributes": [
-              "AccessControl",
               "RawDocComment"
             ],
             "isFromExtension": true,
@@ -16579,70 +16576,189 @@
       "kind": "FloatLiteral",
       "offset": 1051,
       "length": 3,
-      "value": "0.5"
+      "value": "0.2"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/BiometricFramework-code\/BiometricFramework\/ObjectDetection\/ViewControllers\/LivenessViewController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1315,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/BiometricFramework-code\/BiometricFramework\/ObjectDetection\/ViewControllers\/LivenessViewController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1365,
+      "length": 1,
+      "value": "0"
     },
     {
       "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/BiometricFramework-code\/BiometricFramework\/ObjectDetection\/ViewControllers\/LivenessViewController.swift",
       "kind": "Array",
-      "offset": 1162,
+      "offset": 1474,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/BiometricFramework-code\/BiometricFramework\/ObjectDetection\/ViewControllers\/LivenessViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 1199,
-      "length": 1,
-      "value": "3"
-    },
-    {
-      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/BiometricFramework-code\/BiometricFramework\/ObjectDetection\/ViewControllers\/LivenessViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1320,
+      "offset": 1511,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/BiometricFramework-code\/BiometricFramework\/ObjectDetection\/ViewControllers\/LivenessViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 1380,
+      "offset": 1624,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/BiometricFramework-code\/BiometricFramework\/ObjectDetection\/ViewControllers\/LivenessViewController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1726,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/BiometricFramework-code\/BiometricFramework\/ObjectDetection\/ViewControllers\/LivenessViewController.swift",
       "kind": "StringLiteral",
-      "offset": 1661,
+      "offset": 2007,
       "length": 20,
       "value": "\"Starting camera...\""
     },
     {
       "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/BiometricFramework-code\/BiometricFramework\/ObjectDetection\/ViewControllers\/LivenessViewController.swift",
       "kind": "Array",
-      "offset": 1724,
+      "offset": 2070,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/BiometricFramework-code\/BiometricFramework\/ObjectDetection\/ViewControllers\/LivenessViewController.swift",
       "kind": "StringLiteral",
-      "offset": 1878,
+      "offset": 2224,
       "length": 12,
       "value": "\"Processing\""
     },
     {
       "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/BiometricFramework-code\/BiometricFramework\/ObjectDetection\/ViewControllers\/LivenessViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 2242,
+      "offset": 2588,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/BiometricFramework-code\/BiometricFramework\/ObjectDetection\/ViewControllers\/LivenessViewController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2870,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/BiometricFramework-code\/BiometricFramework\/ObjectDetection\/ViewControllers\/LivenessViewController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2918,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/BiometricFramework-code\/BiometricFramework\/ObjectDetection\/ViewControllers\/LivenessViewController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3017,
+      "length": 1,
+      "value": "3"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/BiometricFramework-code\/BiometricFramework\/ObjectDetection\/ViewControllers\/LivenessViewController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3301,
+      "length": 1,
+      "value": "5"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/BiometricFramework-code\/BiometricFramework\/ObjectDetection\/ViewControllers\/LivenessViewController.swift",
       "kind": "Array",
-      "offset": 2288,
+      "offset": 3574,
       "length": 2,
       "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/BiometricFramework-code\/BiometricFramework\/ObjectDetection\/ViewControllers\/LivenessViewController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3984,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/BiometricFramework-code\/BiometricFramework\/ObjectDetection\/ViewControllers\/LivenessViewController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 16837,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/BiometricFramework-code\/BiometricFramework\/ObjectDetection\/ViewControllers\/LivenessViewController.swift",
+      "kind": "FloatLiteral",
+      "offset": 27341,
+      "length": 4,
+      "value": "0.30"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/BiometricFramework-code\/BiometricFramework\/ObjectDetection\/ViewControllers\/LivenessViewController.swift",
+      "kind": "FloatLiteral",
+      "offset": 27350,
+      "length": 4,
+      "value": "0.32"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/BiometricFramework-code\/BiometricFramework\/ObjectDetection\/ViewControllers\/LivenessViewController.swift",
+      "kind": "FloatLiteral",
+      "offset": 27363,
+      "length": 4,
+      "value": "0.40"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/BiometricFramework-code\/BiometricFramework\/ObjectDetection\/ViewControllers\/LivenessViewController.swift",
+      "kind": "FloatLiteral",
+      "offset": 27377,
+      "length": 4,
+      "value": "0.26"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/BiometricFramework-code\/BiometricFramework\/ObjectDetection\/ViewControllers\/LivenessViewController.swift",
+      "kind": "FloatLiteral",
+      "offset": 27625,
+      "length": 4,
+      "value": "90.0"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/BiometricFramework-code\/BiometricFramework\/ObjectDetection\/ViewControllers\/LivenessViewController.swift",
+      "kind": "FloatLiteral",
+      "offset": 27668,
+      "length": 5,
+      "value": "170.0"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/BiometricFramework-code\/BiometricFramework\/ObjectDetection\/ViewControllers\/LivenessViewController.swift",
+      "kind": "FloatLiteral",
+      "offset": 27715,
+      "length": 4,
+      "value": "0.33"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/BiometricFramework-code\/BiometricFramework\/ObjectDetection\/ViewControllers\/LivenessViewController.swift",
+      "kind": "FloatLiteral",
+      "offset": 27782,
+      "length": 3,
+      "value": "2.0"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/BiometricFramework-code\/BiometricFramework\/ObjectDetection\/ViewControllers\/LivenessViewController.swift",
+      "kind": "FloatLiteral",
+      "offset": 27862,
+      "length": 3,
+      "value": "0.6"
     },
     {
       "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/BiometricFramework-code\/BiometricFramework\/ObjectDetection\/Service\/LivenessDetectionService.swift",
@@ -16689,49 +16805,49 @@
     {
       "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/BiometricFramework-code\/BiometricFramework\/ObjectDetection\/Service\/LivenessDetectionService.swift",
       "kind": "FloatLiteral",
-      "offset": 12675,
+      "offset": 12451,
       "length": 4,
       "value": "0.25"
     },
     {
       "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/BiometricFramework-code\/BiometricFramework\/ObjectDetection\/Service\/LivenessDetectionService.swift",
       "kind": "FloatLiteral",
-      "offset": 18154,
+      "offset": 17930,
       "length": 4,
       "value": "15.0"
     },
     {
       "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/BiometricFramework-code\/BiometricFramework\/ObjectDetection\/Service\/LivenessDetectionService.swift",
       "kind": "FloatLiteral",
-      "offset": 18465,
+      "offset": 18241,
       "length": 4,
       "value": "0.12"
     },
     {
       "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/BiometricFramework-code\/BiometricFramework\/ObjectDetection\/Service\/LivenessDetectionService.swift",
       "kind": "FloatLiteral",
-      "offset": 18517,
+      "offset": 18293,
       "length": 4,
       "value": "0.10"
     },
     {
       "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/BiometricFramework-code\/BiometricFramework\/ObjectDetection\/Service\/LivenessDetectionService.swift",
       "kind": "FloatLiteral",
-      "offset": 18569,
+      "offset": 18345,
       "length": 4,
       "value": "0.25"
     },
     {
       "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/BiometricFramework-code\/BiometricFramework\/ObjectDetection\/Service\/LivenessDetectionService.swift",
       "kind": "FloatLiteral",
-      "offset": 19207,
+      "offset": 18983,
       "length": 4,
       "value": "0.30"
     },
     {
       "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/BiometricFramework-code\/BiometricFramework\/ObjectDetection\/Service\/LivenessDetectionService.swift",
       "kind": "BooleanLiteral",
-      "offset": 19601,
+      "offset": 19377,
       "length": 5,
       "value": "false"
     },
